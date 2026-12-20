@@ -1,0 +1,6 @@
+.recreate-options { margin: 0; }
+.recreate-options .choice-group { flex-direction: column; align-items: flex-start; }
+.recreate-options .inline-actions { margin-top: .9rem; }
+#recreate-result table { border-collapse: collapse; width: 100%; }
+#recreate-result th, #recreate-result td { text-align: left; border: 1px solid var(--pink-400); padding: .5rem; vertical-align: top; }
+#recreate-result th { background: var(--pink-200); }

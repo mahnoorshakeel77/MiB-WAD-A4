@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/login_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/login_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="info-page">
+        <h1>Welcome Back, Muse</h1>
+        <form id="entry-form" class="form-stack soft-panel" novalidate method="post">
+            <label for="entry-username">Username</label>
+            <input id="entry-username" name="username" required maxlength="24" autocomplete="username">
+            <small id="username-error" class="error-message"></small>
+            <label for="entry-password">Password</label>
+            <input id="entry-password" name="password" type="password" required minlength="8" maxlength="100" autocomplete="current-password">
+            <small id="password-error" class="error-message"></small>
+            <button type="submit" class="main-btns form-submit">Log In</button>
+            <p id="entry-status" class="form-status" role="status"></p>
+        </form>
+        <p>New here? <a href="signup_page.html">Sign up</a>.</p>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

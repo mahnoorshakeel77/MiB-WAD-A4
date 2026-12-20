@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style my Event/Outfit | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/style_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/style_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="layout">
+        <div class="page-content">
+            <h1 class="main-heading form-heading">Style my Event/Outfit</h1>
+            <form id="style-form" class="form-stack" novalidate>
+                <label for="occasion">Pick your occasion</label>
+                <select id="occasion" name="occasion">
+                    <option value="">I don't have an occasion in mind</option>
+                    <option>Wedding</option><option>Graduation</option><option>Dinner</option>
+                    <option>Party</option><option>Work / university</option><option>Casual outing</option><option>Other</option>
+                </select>
+                <div class="outfit-grid">
+                    <div><label for="outfit-file">Pick your outfit</label>
+                    <input type="file" id="outfit-file" name="outfitFile" accept="image/jpeg,image/png,image/webp">
+                    <p class="preview-notice">Optional JPG, PNG or WebP (maximum 2 MB).</p><div id="outfit-preview" class="photo-preview"></div></div>
+                    <div><label for="outfit">Describe your outfit</label>
+                    <textarea id="outfit" name="outfit" maxlength="300" placeholder="Colours, fabric, accessories..."></textarea></div>
+                </div>
+                <label for="event-time">Pick your event time</label>
+                <select id="event-time" name="time" required><option value="">Choose time</option><option>Daytime</option><option>Nighttime</option></select>
+                <label for="theme">Pick your theme</label>
+                <input id="theme" name="theme" maxlength="100" placeholder="e.g. garden party, vintage, monochrome">
+                <label class="ai-consent"><input type="checkbox" name="aiConsent" required>
+                    I consent to sending my input, any selected photo and relevant saved makeup information to Google Gemini.
+                    Google's free tier may use submitted data to improve its products. <a href="privacy_page.html">Privacy policy</a>.
+                </label>
+                <button class="main-btns form-submit" type="submit">Style Muse</button>
+                <p id="style-status" class="form-status" role="status"></p>
+            </form>
+            <section id="style-result" class="result-panel" hidden aria-live="polite"></section>
+        </div>
+        <aside class="help-panel">
+            <h2>Follow our Lead!</h2>
+            <ol class="help">
+                <li><details><summary>Choose the occasion</summary><p>Pick the nearest match, or leave it open.</p></details></li>
+                <li><details><summary>Share your outfit</summary><p>Upload a photo or describe colors and accessories.</p></details></li>
+                <li><details><summary>Set the event time</summary><p>Daytime and nighttime looks have different finishes.</p></details></li>
+                <li><details><summary>Describe a theme</summary><p>Tell us the mood or dress code.</p></details></li>
+                <li><details><summary>Pick a muse</summary><p>Choose from the AI-generated looks and save a plan you like.</p></details></li>
+            </ol>
+            <h2>Tips</h2>
+            <ul class="tips">
+                <li>Include your outfit colours.</li>
+                <li>Consider venue lighting.</li>
+                <li>Choose a look you feel comfortable wearing.</li>
+            </ul>
+        </aside>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

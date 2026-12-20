@@ -1,0 +1,3 @@
+.info-page h2 { color: #a82e69; }
+#privacy-print { margin-top: 1rem; }
+@media print { #site-header, #site-footer, #privacy-print { display: none !important; } }

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recreate a Look | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/recreate_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/recreate_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="layout">
+        <div class="page-content">
+            <h1 class="main-heading form-heading">Recreate a Look</h1>
+            <form id="recreate-form" class="form-stack" novalidate>
+                <label for="muse-file">What look would you like to recreate?</label>
+                <button type="button" id="upload-muse" class="main-btns">Upload Muse</button>
+                <input type="file" id="muse-file" name="muse" accept="image/jpeg,image/png,image/webp" hidden>
+                <div class="photo-preview" id="muse-preview"></div>
+                <p class="preview-notice">Upload one JPG, PNG or WebP image (maximum 2 MB).</p>
+                <fieldset class="soft-panel recreate-options">
+                    <legend>Customize your muse</legend>
+                    <div class="choice-group">
+                        <label><input type="checkbox" name="vault" checked> Consider my Makeup Vault</label>
+                        <label><input type="checkbox" name="preferences" checked> Consider my Preferences</label>
+                        <label><input type="checkbox" name="suggest" checked> Suggest new products</label>
+                    </div>
+                    <div class="inline-actions">
+                        <a href="add_products_page.html">+ Add new products</a>
+                        <a href="share_preferences_page.html">+ Add new preferences</a>
+                    </div>
+                </fieldset>
+                <label for="recreate-notes">Describe the inspiration (optional)</label>
+                <textarea id="recreate-notes" name="notes" maxlength="500" placeholder="A smoky eye, red lip, dewy base..."></textarea>
+                <label class="ai-consent"><input type="checkbox" name="aiConsent" required>
+                    I consent to sending my input, any selected photo and relevant saved makeup information to Google Gemini.
+                    Google's free tier may use submitted data to improve its products. <a href="privacy_page.html">Privacy policy</a>.
+                </label>
+                <button class="main-btns form-submit" type="submit">Recreate Muse</button>
+                <p id="recreate-status" class="form-status" role="status"></p>
+            </form>
+            <section id="recreate-result" class="result-panel" hidden aria-live="polite"></section>
+        </div>
+        <aside class="help-panel">
+            <h2>Follow our Lead!</h2>
+            <ol class="help">
+                <li><details><summary>Upload a muse</summary><p>Choose a clear, well-lit photo of a makeup look you love.</p></details></li>
+                <li><details><summary>Use your vault</summary><p>Include products that you already own.</p></details></li>
+                <li><details><summary>Share your preferences</summary><p>Select whether your saved preferences should be considered.</p></details></li>
+                <li><details><summary>Add details</summary><p>Describe important colors or finishes.</p></details></li>
+                <li><details><summary>Recreate your muse</summary><p>MiB analyzes the reference image and creates a step-by-step recreation guide.</p></details></li>
+            </ol>
+            <h2>Tips</h2>
+            <ul class="tips">
+                <li>Choose one clear inspiration photo.</li>
+                <li>Avoid heavy filters and low lighting.</li>
+                <li>Experiment with products you already own.</li>
+            </ul>
+        </aside>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

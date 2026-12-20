@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share my Preferences | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/share_preferences_page.css">
+    <script src="../../index.js" defer></script>
+
+    <script src="../JS/share_preferences_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="layout">
+        <div class="page-content">
+            <h1 class="main-heading form-heading">Share my Preferences</h1>
+            <form id="preferencesForm" class="form-stack preferences-form" novalidate aria-label="Makeup preferences">
+
+            <div class="form-group">
+                <label for="preferredName">Preferred Name</label>
+
+                <input type="text" id="preferredName"
+                    name="preferredName"
+                    placeholder="Enter your preferred name">
+
+                <small class="error-message" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="altEmail">Alternative Email (optional)</label>
+
+                <input type="text" inputmode="email" id="altEmail"
+                    name="altEmail"
+                    placeholder="Enter your email address">
+
+                <small class="error-message" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="altPhone">Alternative Phone (optional)</label>
+
+                <input type="text" inputmode="tel" id="altPhone"
+                    name="altPhone"
+                    placeholder="03XXXXXXXXX">
+
+                <small class="error-message" id="phoneError"></small>
+            </div>
+
+
+            <div class="form-group">
+                <label for="age">Age</label>
+
+                <input type="number" id="age"
+                    step="1" name="age"
+                    placeholder="Enter your age"
+                    min="13" max="100">
+
+                <small class="error-message" id="ageError"></small>
+            </div>
+
+            <div class="form-group">
+
+                <label id="style-label">Preferred Style of Makeup</label>
+
+                <div class="choice-group" role="group" aria-labelledby="style-label">
+
+                    <label>
+                        <input type="checkbox" name="makeupStyle"
+                            value="Natural">
+                        Natural
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="makeupStyle"
+                            value="Soft Glam">
+                        Soft Glam
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="makeupStyle"
+                            value="Full Glam">
+                        Full Glam
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="makeupStyle"
+                            value="Work/Office">
+                        Work/Office
+                    </label>
+
+                </div>
+
+                <small class="error-message" id="styleError"></small>
+
+            </div>
+
+
+            
+            <div class="form-group">
+
+                <label id="skin-label">My Skin Type</label>
+
+                <div class="choice-group" role="group" aria-labelledby="skin-label">
+
+                    <label>
+                        <input type="checkbox" name="skinType"
+                            value="Oily">
+                        Oily
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skinType"
+                            value="Dry">
+                        Dry
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skinType"
+                            value="Combination">
+                        Combination
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skinType"
+                            value="Normal">
+                        Normal
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skinType"
+                            value="Sensitive">
+                        Sensitive
+                    </label>
+
+                </div>
+
+                <small class="error-message" id="skinError"></small>
+
+            </div>
+
+
+        
+            <div class="form-group">
+
+                <label for="region">My Region</label>
+
+                <select id="region" name="region">
+
+                    <option value="">Select your region</option>
+                    <option value="South Asia">South Asia</option>
+                    <option value="East Asia">East Asia</option>
+                    <option value="Middle East">Middle East</option>
+                    <option value="Europe">Europe</option>
+                    <option value="North America">North America</option>
+                    <option value="Africa">Africa</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+                <small class="error-message" id="regionError"></small>
+
+            </div>
+
+
+                        <div class="form-group">
+                <label for="skillLevel">Skill level</label>
+                <select id="skillLevel" name="skillLevel">
+                    <option value="1">Beginner</option><option value="2">Intermediate</option><option value="3">Advanced</option>
+                </select>
+                <label for="climate">Home climate</label>
+                <select id="climate" name="climate"><option value="">Select (optional)</option><option>Hot and humid</option><option>Hot and dry</option><option>Cold</option><option>Mild</option></select>
+                <label for="occupation">Occupation (optional)</label>
+                <input id="occupation" name="occupation" maxlength="80" placeholder="Student, professional...">
+                <label for="gender">Gender (optional)</label>
+                <select id="gender" name="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Other</option></select>
+                <label for="glasses">Do you wear glasses?</label>
+                <select id="glasses" name="glasses"><option value="">Select (optional)</option><option>Yes</option><option>No</option><option>Sometimes</option></select>
+                <label for="extraPreferences">Additional preferences (optional)</label>
+                <textarea id="extraPreferences" name="extraPreferences" maxlength="500" placeholder="Favourite finishes, colours or ingredients to avoid"></textarea>
+            </div>
+            <button type="submit" class="save-button main-btns form-submit">
+                Save for My Muse
+            </button>
+
+        </form>
+            <p id="errors" class="form-status" role="status"></p>
+
+        </div>
+        <aside class="help-panel">
+            <h2>Follow our Lead!</h2>
+            <ol class="help">
+                <li><details><summary>Choose your favourite styles</summary><p>Select all the looks you enjoy wearing.</p></details></li>
+                <li><details><summary>Select your skin type</summary><p>Choose the options that apply to you.</p></details></li>
+                <li><details><summary>Enter your region and age</summary><p>These are part of the preference profile.</p></details></li>
+                <li><details><summary>Add optional details</summary><p>Climate, glasses, and your skill level help personalize future routines.</p></details></li>
+                <li><details><summary>Save your preferences</summary><p>You can return and change the profile any time.</p></details></li>
+            </ol>
+            <h2>Tips</h2>
+            <ul class="tips">
+                <li>Be as specific as you like.</li>
+                <li>Alternate contact information is optional.</li>
+                <li>You can edit your choices later.</li>
+            </ul>
+        </aside>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

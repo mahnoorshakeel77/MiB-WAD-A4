@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/signup_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/signup_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="info-page">
+        <h1>Become Our Muse</h1>
+        <form id="entry-form" class="form-stack soft-panel" novalidate method="post">
+            <label for="entry-name">Full name</label>
+            <input id="entry-name" name="name" required maxlength="60" autocomplete="name">
+            <small id="name-error" class="error-message"></small>
+            <label for="entry-username">Username</label>
+            <input id="entry-username" name="username" required maxlength="24" autocomplete="username">
+            <small id="username-error" class="error-message"></small>
+            <label for="entry-password">Password</label>
+            <input id="entry-password" name="password" type="password" required minlength="8" maxlength="100" autocomplete="new-password">
+            <small id="password-error" class="error-message"></small>
+            <label for="entry-contact">Contact (email or Pakistani mobile number)</label>
+            <input id="entry-contact" name="contact" required maxlength="100">
+            <small id="contact-error" class="error-message"></small>
+            <button type="submit" class="main-btns form-submit">Sign Up</button>
+            <p id="entry-status" class="form-status" role="status"></p>
+        </form>
+        <p>Already registered? <a href="login_page.html">Log in</a>.</p>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

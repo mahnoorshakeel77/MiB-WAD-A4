@@ -1,0 +1,11 @@
+/* Preference fields use the site's pink borders, spacing and typography. */
+.preferences-form { gap: .65rem; }
+.preferences-form .form-group { margin: .3rem 0; }
+.preferences-form .form-group > label { font-weight: 700; }
+.preferences-form .choice-group { margin: .5rem 0; }
+.preferences-form .form-group > select,
+.preferences-form .form-group > input,
+.preferences-form .form-group > textarea { max-width: 100%; }
+.preferences-form .form-group > select + label,
+.preferences-form .form-group > input + label { margin-top: 1rem; }
+.save-button { margin-top: 1rem; }

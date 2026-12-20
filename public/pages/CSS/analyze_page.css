@@ -1,0 +1,14 @@
+/*ANALYZE SELFIES PAGE*/
+#analyze-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-large);
+}
+
+
+#analyze-form .look-details { align-items: stretch; }
+#analyze-form .add-photos { align-items: center; }
+#analyze-form .photo-preview { flex-basis: 100%; }
+
+#analyze-result .small-btn[aria-pressed="true"] { background: var(--pink-200); border-color: #a82e69; }
+#analyze-result .inline-actions { margin: .8rem 0; }

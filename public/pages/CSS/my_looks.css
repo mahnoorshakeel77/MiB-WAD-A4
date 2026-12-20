@@ -1,0 +1,204 @@
+
+/* SAVED LOOKS PAGE */
+
+#saved-looks-intro {
+    text-align: center;
+    margin-bottom: var(--space-large);
+}
+
+#saved-looks-intro .main-heading {
+    font-size: 3.5rem;
+    margin-bottom: var(--space-small);
+}
+
+#saved-looks-intro p {
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+.saved-count {
+    display: inline-block;
+    margin-top: var(--space-med) !important;
+    padding: 0.4rem 1.2rem;
+    background-color: var(--pink-200);
+    border: 2px solid var(--pink-400);
+    border-radius: 2rem;
+    font-weight: 700;
+}
+
+
+/* SAVED LOOKS LIST */
+
+#saved-looks-list {
+    margin-top: var(--space-large);
+}
+
+#saved-looks-list h2 {
+    text-align: center;
+    margin-bottom: var(--space-large);
+}
+
+
+/* SORTING DROPDOWN */
+
+.looks-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-small);
+    margin-bottom: var(--space-large);
+}
+
+.looks-controls label {
+    font-weight: 700;
+}
+
+.looks-controls select {
+    padding: 0.6rem 1rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--ink);
+    background-color: var(--white);
+    border: 2px solid var(--pink-400);
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.looks-controls select:focus {
+    outline: 2px solid var(--pink-600);
+    outline-offset: 2px;
+}
+
+
+.looks-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-med);
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+/* INDIVIDUAL LOOK CARDS */
+
+.look-card {
+    background-color: var(--white);
+    border: var(--border-ink);
+    border-radius: var(--radius);
+    box-shadow: 0 3px 8px rgba(209, 11, 137, 0.12);
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+
+.look-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+
+/* CLICKABLE DROPDOWN HEADING */
+
+.look-card summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-small);
+    padding: var(--space-med) 1.3rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.look-card summary::-webkit-details-marker {
+    display: none;
+}
+
+.look-card summary::after {
+    content: "+";
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--pink-600);
+}
+
+.look-card[open] summary::after {
+    content: "−";
+}
+
+.look-name {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+
+/* SKILL LEVEL LABELS */
+
+.look-level {
+    padding: 0.25rem 0.9rem;
+    border-radius: 2rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.beginner {
+    background-color: var(--mint-100);
+}
+
+.intermediate {
+    background-color: var(--yellow-100);
+}
+
+.advanced {
+    background-color: var(--sky-100);
+}
+
+
+/* EXPANDED LOOK INFORMATION */
+
+.look-info {
+    padding: var(--space-med) 1.3rem;
+    border-top: 2px dashed var(--pink-400);
+    background-color: var(--pink-100);
+}
+
+.look-info p {
+    margin-bottom: 0.4rem;
+}
+
+.look-info p:last-child {
+    margin-top: var(--space-small);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media only screen and (max-width: 600px) {
+
+    .looks-controls {
+        flex-direction: column;
+    }
+
+    .looks-controls select {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    #saved-looks-intro .main-heading {
+        font-size: 2.8rem;
+    }
+
+    .look-card summary {
+        padding: 0.8rem;
+    }
+
+    .look-name {
+        font-size: 1.5rem;
+    }
+
+    .look-info {
+        padding: 0.8rem;
+    }
+
+}
+.look-info ol { padding-left: 1.4rem; margin: .7rem 0; }
+.look-info button { margin-top: .6rem; }
+#saved-looks-list .preview-notice { max-width: 850px; margin: 0 auto .8rem; }

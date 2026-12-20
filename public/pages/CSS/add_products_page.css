@@ -1,0 +1,11 @@
+.vault-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.vault-fields > div { min-width: 0; }
+.vault-fields input { margin-top: .5rem; }
+.vault-box { margin-top: 2rem; padding: 1.2rem; background: var(--pink-200); border-radius: .75rem; border: 1px solid var(--pink-300); }
+.vault-box h2 { color: #a82e69; }
+.vault-count { color: var(--muted); font-size: .9rem; }
+#vault-list { list-style: none; padding: 0; margin: 0; }
+#vault-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .7rem; align-items: center; border-top: 1px solid var(--pink-300); padding: .8rem 0; }
+#vault-list li p { font-size: .85rem; color: var(--muted); margin-top: .2rem; }
+#vault-list li strong { font-weight: 700; }
+@media (max-width: 600px) { .vault-fields { grid-template-columns: 1fr; } }

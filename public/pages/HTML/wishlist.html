@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <title>Wishlist</title>
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/wishlist.css">
+    <script src="../../index.js" defer></script>
+    <script src="../JS/wishlist.js" defer></script>
+</head>
+
+<body data-page="app">
+
+    <header id="site-header">
+
+       
+
+    </header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+
+    <main>
+
+        <section id="wishlist-intro">
+
+            <h1 class="main-heading">My Wishlist</h1>
+
+            <p>
+                All the makeup products you have your eye on!
+                Keep track of your beauty favourites and discover
+                something new to add to your collection.
+            </p>
+
+            <p class="wishlist-count">0 products saved</p>
+
+        </section>
+
+
+        <section id="wishlist-products">
+
+            <h2>Beauty Wishlist</h2>
+
+        <div class="wishlist-controls">
+        <label for="category-filter">Filter by category:</label>
+
+         <select id="category-filter">
+            <option value="all">All Products</option>
+            <option value="Eyeshadow">Eyeshadow Palettes</option>
+            <option value="Foundation">Foundation</option>
+            <option value="Concealer">Concealer</option>
+            <option value="Loose Powder">Loose Powder</option>
+            <option value="Eyeliner">Eyeliner</option>
+            <option value="Blush">Blush</option>
+            <option value="Mascara">Mascara</option>
+            <option value="Lipstick">Lipstick</option>
+            <option value="Lip Stain">Lip Stain</option>
+            <option value="Lip Oil">Lip Oil</option>
+            <option value="Setting Spray">Setting Spray</option>
+            <option value="Compact Powder">Compact Powder</option>
+            <option value="Lip Liner">Lip Liner</option>
+        </select>
+       </div>
+
+<p id="wishlist-count">0 saved products found</p>
+
+<p id="no-products" class="no-products" hidden>
+    No saved products in this category.
+</p>
+
+            <p class="wishlist-note">
+                Select any product to see more details.
+            </p>
+
+            <form id="wishlist-add" class="form-stack soft-panel">
+                <h3>Add a product to your wishlist</h3>
+                <label for="wish-name">Product name</label>
+                <input id="wish-name" name="name" required maxlength="100" placeholder="Brand and product">
+                <label for="wish-category">Category</label>
+                <select id="wish-category" name="category" required></select>
+                <button type="submit" class="main-btns">Add to wishlist</button>
+                <p id="wish-status" class="form-status" role="status"></p>
+            </form>
+            <div class="products-container">
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Eyeshadow</span>
+                        <span class="product-name">Makeup by Mario Ethereal Eyes Eyeshadow Palette</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Makeup by Mario</p>
+                        <p>A versatile palette featuring wearable matte,
+                            metallic and shimmer shades.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Eyeshadow</span>
+                        <span class="product-name">Urban Decay Naked3 Eyeshadow Palette</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Urban Decay</p>
+                        <p>A rose-toned neutral palette for soft,
+                            everyday and evening eye looks.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Eyeshadow</span>
+                        <span class="product-name">Natasha Denona I Need a Nude Eyeshadow Palette</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Natasha Denona</p>
+                        <p>A collection of neutral shades with matte,
+                            metallic and shimmer finishes.</p>
+                    </div>
+                </details>
+
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Foundation</span>
+                        <span class="product-name">Estée Lauder Double Wear Stay-in-Place Foundation</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Estée Lauder</p>
+                        <p>A long-wear foundation known for its
+                            buildable coverage and matte finish.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Foundation</span>
+                        <span class="product-name">IT Cosmetics Your Skin But Better CC+ Cream</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> IT Cosmetics</p>
+                        <p>A colour-correcting base product that combines
+                            coverage with skincare-inspired ingredients.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Foundation</span>
+                        <span class="product-name">TIRTIR Mask Fit Red Cushion Foundation</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> TIRTIR</p>
+                        <p>A cushion foundation offering buildable
+                            coverage and a smooth-looking finish.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Concealer</span>
+                        <span class="product-name">NARS Radiant Creamy Concealer</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> NARS</p>
+                        <p>A creamy concealer designed to brighten
+                            and conceal while maintaining a radiant finish.</p>
+                    </div>
+                </details>
+                
+                 <details class="product-card">
+                    <summary>
+                        <span class="product-category">Loose Powder</span>
+                        <span class="product-name">Laura Mercier Loose Powder</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Laura Mercier</p>
+                        <p>A lightweight loose powder designed to set makeup
+                            and provide a smooth, natural finish.</p>
+                    </div>
+                </details>
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Blush</span>
+                        <span class="product-name">Rare Beauty Soft Pinch Liquid Blush</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Rare Beauty</p>
+                        <p>A highly pigmented liquid blush available
+                            in a range of shades and finishes.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Blush</span>
+                        <span class="product-name">Nyx Cosmetics Buttermelt Blush</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Nyx Cosmetics</p>
+                        <p>A powder blush designed for easy
+                            application and blending.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Mascara</span>
+                        <span class="product-name">Maybelline Lash Sensational Sky High Mascara</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Maybelline</p>
+                        <p>A popular mascara designed to add length
+                            and volume to lashes.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Mascara</span>
+                        <span class="product-name">Essence Cosmetics I Love Extreme Mascara</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Essence Cosmetics</p>
+                        <p>A lash-lifting mascara designed to separate
+                            and define lashes.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Eyeliner</span>
+                        <span class="product-name">Huda Beauty Liquid Eyeliner</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Huda Beauty</p>
+                        <p>A precise liquid eyeliner known for its
+                            long-lasting wear and smooth application.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Lipstick</span>
+                        <span class="product-name">MAC Cosmetics Silky Matte Lipstick</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> MAC Cosmetics</p>
+                        <p>A matte lipstick range offering classic
+                            and statement shades.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Lip Stain</span>
+                        <span class="product-name">Wonderskin Wonder Blading Lip Stain</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> Wonderskin</p>
+                        <p>A peel-off lip stain designed to leave
+                            behind long-lasting colour.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Lip Oil</span>
+                        <span class="product-name">e.l.f. Glow Reviver Lip Oil</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> e.l.f. Cosmetics</p>
+                        <p>A tinted lip oil that adds shine
+                            and a comfortable glossy finish.</p>
+                    </div>
+                </details>
+
+
+                <details class="product-card">
+                    <summary>
+                        <span class="product-category">Setting Spray</span>
+                        <span class="product-name">OneSize On 'Til Dawn Setting Spray</span>
+                    </summary>
+                    <div class="product-info">
+                        <p><strong>Brand:</strong> OneSize by Patrick Ta</p>
+                        <p>A setting spray designed to  help makeup
+                            stay in place for 16 hours and maintain its finish.</p>
+                    </div>
+                </details>
+
+
+            </div>
+
+            <h2>Product inspiration</h2>
+            <p class="wishlist-note">Explore products to add to your wishlist.</p>
+            <p id="inspiration-empty" class="no-products" hidden>No suggested products in this category.</p>
+            <div id="product-inspiration" class="products-container"></div>
+        </section>
+
+    </main>
+
+    <footer id="site-footer">
+    </footer>
+
+</body>
+</html>

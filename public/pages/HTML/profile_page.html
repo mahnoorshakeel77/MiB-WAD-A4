@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/profile_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/profile_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="info-page">
+        <h1>My Profile</h1>
+        <div class="profile-summary soft-panel">
+            <img src="../../assets/images/Pink profile placeholder (1).png" alt="Profile picture">
+            <div><h2 id="profile-name">Muse</h2><p id="profile-account"></p><p id="profile-note">Profile</p></div>
+        </div>
+        <div class="profile-links">
+            <a class="main-btns" href="my_looks.html">Saved Looks</a>
+            <a class="main-btns" href="wishlist.html">Wishlist</a>
+            <a class="main-btns" href="add_products_page.html">Makeup Vault</a>
+            <a class="main-btns" href="share_preferences_page.html">Edit Preferences</a>
+        </div>
+        <form id="profile-form" class="form-stack soft-panel">
+            <label for="display-name">Display name</label>
+            <input id="display-name" name="displayName" required maxlength="60">
+            <button type="submit" class="main-btns">Update Profile</button>
+            <p id="profile-status" class="form-status" role="status"></p>
+        </form>
+
+        <button type="button" class="small-btn" id="sign-out">Log Out</button>
+        <button type="button" class="small-btn" id="clear-data">Delete my account and data</button>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

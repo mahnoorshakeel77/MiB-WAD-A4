@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/contact_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/contact_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="info-page">
+        <h1>Contact MiB</h1>
+        <p>Muse in Beauty is a WAD course project by Mahnoor Shakeel and Hibba Hussain at Quaid-i-Azam University.</p>
+        <p>Sign in to send feedback to the MiB project team. Your message is saved for the team to review.</p>
+        <form id="contact-form" class="form-stack soft-panel">
+            <label for="feedback">Your feedback</label>
+            <textarea id="feedback" required maxlength="500" placeholder="Share an idea, report a problem, or tell us what you liked."></textarea>
+            <button class="main-btns" type="submit">Submit feedback</button>
+            <p id="contact-status" class="form-status" role="status"></p>
+        </form>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>

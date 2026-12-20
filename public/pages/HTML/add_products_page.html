@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add my Products | MiB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../CSS/add_products_page.css">
+    <script src="../../index.js" defer></script>
+    
+    <script src="../JS/add_products_page.js" defer></script>
+</head>
+<body data-page="app">
+    <header id="site-header"></header>
+    <noscript><p class="soft-panel">MiB requires JavaScript for navigation, forms and interactive content. Please enable JavaScript.</p></noscript>
+    <main class="layout">
+        <div class="page-content">
+            <h1 class="main-heading form-heading">Add my Products</h1>
+            <form id="vault-form" class="form-stack vault-form" novalidate>
+                <div class="vault-fields">
+                    <div class="form-group">
+                        <label for="brand">Makeup brand</label>
+                        <select id="brand" name="brand" required></select>
+                        <input id="custom-brand" name="customBrand" maxlength="60" placeholder="Enter brand name" aria-label="Custom brand" hidden disabled>
+                        <small id="brand-error" class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="product-type">Product type</label>
+                        <select id="product-type" name="category" required disabled></select>
+                        <small id="type-error" class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="product-name">Product name</label>
+                        <select id="product-name" name="productName" required disabled></select>
+                        <input id="custom-name" name="customName" maxlength="100" placeholder="Enter product name" aria-label="Custom product name" hidden disabled>
+                        <small id="name-error" class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="product-shade">Product shade</label>
+                        <select id="product-shade" name="shade" required disabled></select>
+                        <input id="custom-shade" name="customShade" maxlength="40" placeholder="Enter shade name or code" aria-label="Custom shade" hidden disabled>
+                        <small id="shade-error" class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Quantity owned</label>
+                        <input id="quantity" name="quantity" type="number" value="1" min="1" max="50" step="1" required>
+                        <small id="quantity-error" class="error-message"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="finish">Finish</label>
+                        <select id="finish" name="finish" required>
+                            <option value="">Select finish</option>
+                            <option>Matte</option><option>Natural</option><option>Dewy</option>
+                            <option>Satin</option><option>Shimmer</option><option>Glossy</option>
+                            <option>Other / not applicable</option>
+                        </select>
+                        <small id="finish-error" class="error-message"></small>
+                    </div>
+                </div>
+                <div class="choice-group">
+                    <label><input type="checkbox" id="favorite" name="favorite"> Mark as a favourite</label>
+                </div>
+                <button type="submit" class="main-btns form-submit">Keep in Makeup Vault</button>
+                <p id="vault-status" class="form-status" role="status"></p>
+            </form>
+            <section class="vault-box" aria-labelledby="vault-title">
+                <h2 id="vault-title">My Makeup Vault</h2>
+                <p id="vault-count" class="vault-count"></p>
+                <p id="vault-empty">Your Makeup Vault is currently empty.</p>
+                <ul id="vault-list"></ul>
+            </section>
+        </div>
+        <aside class="help-panel">
+            <h2>Follow our Lead!</h2>
+            <ol class="help">
+                <li><details><summary>Choose a brand</summary><p>Find the brand of the makeup product you own.</p></details></li>
+                <li><details><summary>Choose your product type</summary><p>Select a category, then the name of your product.</p></details></li>
+                <li><details><summary>Select the shade</summary><p>Choose the closest shade, or enter your exact shade if it is not listed.</p></details></li>
+                <li><details><summary>Save your product</summary><p>Add your product to your personal makeup collection.</p></details></li>
+                <li><details><summary>Manage your collection</summary><p>Review and remove products from the vault below.</p></details></li>
+            </ol>
+            <h2>Tips</h2>
+            <ul class="tips">
+                <li>Include the exact shade when possible.</li>
+                <li>Avoid duplicates.</li>
+                <li>Update the vault when your makeup collection changes.</li>
+            </ul>
+        </aside>
+    </main>
+    <footer id="site-footer"></footer>
+</body>
+</html>
