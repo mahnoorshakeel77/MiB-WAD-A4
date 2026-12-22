@@ -4,7 +4,7 @@
 ### Project Members
 
 - Mahnoor Shakeel (04072413032)  Vercel Link: https://mib-wad-a4-mahnoor-shakeel.vercel.app/
-- Hibba Hussain (04072413003)
+- Hibba Hussain (04072413003)   Vercel Link: https://mibwada4.vercel.app/
 
 ## 1. Project Description
 
